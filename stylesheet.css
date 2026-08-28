@@ -120,6 +120,60 @@ name {
   -webkit-transition: opacity .2s ease-in-out;
 }
 
+.item-list > tbody > tr > td {
+  vertical-align: top !important;
+}
+
+.publication-status,
+.publication-status a {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.humanoidmimicgen-teaser {
+  width: 160px;
+  height: 90px;
+  position: relative;
+  overflow: hidden;
+}
+
+.humanoidmimicgen-teaser video {
+  display: block;
+}
+
+.humanoidmimicgen-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.62);
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.humanoidmimicgen-wordmark {
+  display: block;
+  width: 148px;
+  height: auto;
+}
+
+.humanoidmimicgen-tagline {
+  max-width: 145px;
+  color: #3a3a3c;
+  font-size: 8px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+.humanoidmimicgen-overlay.visible {
+  opacity: 1;
+}
+
 .fade {
   transition: opacity .2s ease-in-out;
   -moz-transition: opacity .2s ease-in-out;

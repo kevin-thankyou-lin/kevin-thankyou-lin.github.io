@@ -63,8 +63,54 @@
                             </tr>
                         </tbody>
                     </table>
-                    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+                    <table class="item-list" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
                         <tbody>
+
+                            <tr>
+                                <td style="padding:12px 20px;width:25%;vertical-align:middle">
+                                    <div class="one">
+                                        <div class="humanoidmimicgen-teaser">
+                                            <video id="humanoidmimicgen_video" src="videos/humanoidmimicgen.mp4" width="160" autoplay loop muted playsinline></video>
+                                            <div id="humanoidmimicgen_overlay" class="humanoidmimicgen-overlay">
+                                                <img class="humanoidmimicgen-wordmark" src="images/humanoidmimicgen-logo.png" alt="HumanoidMimicGen">
+                                                <span class="humanoidmimicgen-tagline">Data Generation for Loco-Manipulation</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <script type="text/javascript">
+                                        const humanoidmimicgenVideo = document.getElementById('humanoidmimicgen_video');
+                                        const humanoidmimicgenOverlay = document.getElementById('humanoidmimicgen_overlay');
+                                        humanoidmimicgenVideo.addEventListener('timeupdate', function() {
+                                          humanoidmimicgenOverlay.classList.toggle('visible', humanoidmimicgenVideo.currentTime >= 3.25);
+                                        });
+                                    </script>
+                                </td>
+                                <td style="padding:12px 20px;width:75%;vertical-align:middle">
+                                    <a href="https://humanoidmimicgen.github.io/">
+                                        <papertitle>HumanoidMimicGen: Data Generation for Loco-Manipulation via Whole-Body Planning and Adaptation</papertitle>
+                                    </a>
+                                    <br>
+                                    <strong>Kevin Lin*</strong>,
+                                    <a href="https://ai.stanford.edu/~amandlek/">Ajay Mandlekar*</a>,
+                                    <a href="https://web.mit.edu/caelan/www/">Caelan Reed Garrett*</a>,
+                                    <a href="https://chernyadev.github.io/">Nikita Chernyadev</a>,
+                                    <a href="https://scholar.google.ca/citations?user=sCYV0zYAAAAJ">Yu Fang</a>,
+                                    <a href="https://dingry.github.io/">Runyu Ding</a>,
+                                    <a href="https://xieleo5.github.io/">Yuqi Xie</a>,
+                                    <a href="https://www.linkedin.com/in/justin-tran-488872296/">Justin Tran</a>,
+                                    <a href="https://jimfan.me/">Linxi Fan†</a>,
+                                    <a href="https://www.cs.utexas.edu/~yukez/">Yuke Zhu†</a>
+                                    <br>
+                                    <span class="publication-status"><em>Under Review</em> · <span style="color:#ff0000">Best Paper Finalist, <a href="https://sites.google.com/view/icra-2026-sdrl-workshop/home">ICRA 2026 Workshop on Synthetic Data for Robot Learning</a></span></span>
+                                    <br>
+                                    <a href="https://arxiv.org/abs/2605.27724">arXiv</a> /
+                                    <a href="https://humanoidmimicgen.github.io/">website</a> /
+                                    <a href="https://openreview.net/forum?id=ekzk7TSLKr">OpenReview</a>
+                                    <p style="margin:8px 0 0">
+                                        HumanoidMimicGen generates thousands of humanoid loco-manipulation demonstrations from a single teleoperated demonstration.
+                                    </p>
+                                </td>
+                            </tr>
 
                             <tr onmouseout="groot_stop()" onmouseover="groot_start()" class="spaceUnder">
                                 <td style="padding:20px;width:25%;vertical-align:middle">
@@ -541,7 +587,7 @@
                         </tbody>
                     </table>
 
-                    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+                    <table class="item-list" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
                         <tbody>
 
                             <tr onmouseout="dualrefl_stop()" onmouseover="dualrefl_start()">
