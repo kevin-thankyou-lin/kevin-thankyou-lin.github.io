@@ -124,12 +124,6 @@ name {
   vertical-align: top !important;
 }
 
-.publication-status,
-.publication-status a {
-  font-size: 12px;
-  white-space: nowrap;
-}
-
 .humanoidmimicgen-teaser {
   width: 160px;
   height: 90px;
